@@ -5,7 +5,7 @@ This repo is a collection of SCART (EuroSCART) Gender changers/couplers, schemat
 
 # Why/About
 
-When I was designing a [previous project](https://github.com/circuitsable/SCARTAudioExtractor), I had to fully understand the SCART standard for the project to be sucessful, which I found difficult to do. This may be due to my inexperience in dealing with connectors or understanding concepts of how the video signals being sent over the SCART cable work. This repository includes working schematics & PCBS for SCART gender changers/couplers, as well as a very short "cable", which would have helped me greatly when desinging my previous project.
+When I was designing a [previous project](https://github.com/circuitsable/SCARTAudioExtractor), I had to fully understand the SCART standard for the project to be sucessful, which I found difficult to do. This may be due to my inexperience in dealing with connectors or understanding concepts of how the video signals being sent over the SCART cable work. This repository includes working schematics & PCBs for SCART gender changers/couplers, as well as a very short "cable", which would have helped me greatly when desinging my previous project.
 
 I am hoping this information may be helpful to someone else, despite how easy this may be to figure out on your own or its nicheness.
 
